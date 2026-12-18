@@ -17,7 +17,7 @@
 | Category | Tool | Description | Stack | Status |
 | :--- | :--- | :--- | :--- | :---: |
 | [Study & Learning](./01-study-and-learning/) | [PDF Study Reader](./01-study-and-learning/pdf-study-reader/) | Local-first desktop PDF reader with highlights, study notes, and markdown export. | C# / WPF | 📝 Planned |
-| [Productivity & Time](./02-productivity-and-time/) | [Time Planner Desktop](./02-productivity-and-time/time-planner-desktop/) | Offline daily time-blocking and task planner with local SQLite persistence. | C# / WPF | 📝 Planned |
+| [Productivity & Time](./02-productivity-and-time/) | [Time Planner Desktop](./02-productivity-and-time/time-planner-desktop/) | Offline daily time-blocking and task planner with local SQLite persistence and EN/TR language switch. | C# / WPF | 📝 Planned |
 | [Health & Fitness](./03-health-and-fitness/) | [Workout Log Tracker](./03-health-and-fitness/workout-log-tracker/) | Minimal local-first exercise log, progressive overload tracker, and workout history viewer. | Python / CLI | 📝 Planned |
 | [Daily Utilities](./04-daily-utilities/) | [Bulk File Renamer](./04-daily-utilities/bulk-file-renamer/) | Fast batch file renaming utility with regex, numbering, and safe dry-run previews. | Python / CLI | 📝 Planned |
 | [Dev & System Helpers](./05-dev-and-system-helpers/) | [Local Backup Sync](./05-dev-and-system-helpers/local-backup-sync/) | Incremental folder backup and local mirror utility with checksum verification. | Python / CLI | 📝 Planned |
@@ -38,12 +38,31 @@ Each tool lives in its own isolated folder with its own `README.md`, `SPEC.md`, 
 
 ---
 
-## 🚀 Quick Start & Releases
+## 🚀 Quick Start & Easy One-Click Install (`.exe`)
 
-### Download Pre-Built Binaries (No Build Required)
-When a tool reaches `✅ Ready`, pre-packaged `.exe` / `.zip` builds are published on the [**GitHub Releases**](https://github.com/CetinSenkul/Mini-Life-Tools-With-Vibecoding/releases) page.
+Choose your Windows version below to download the ready-to-run **self-contained `.exe`** (no `.NET`, Python, or complex setup required):
 
-Because multiple tools share one monorepo, releases follow the tag format `<tool-slug>/v<semver>` (for example, `pdf-study-reader/v0.1.0`).
+<p align="left">
+  <a href="https://github.com/CetinSenkul/Mini-Life-Tools-With-Vibecoding/releases">
+    <img src="https://img.shields.io/badge/Install_for_Windows_11-.exe_(One--Click)-0078D6?style=for-the-badge&logo=windows11&logoColor=white" alt="Install for Windows 11 (.exe)" />
+  </a>
+  &nbsp;
+  <a href="https://github.com/CetinSenkul/Mini-Life-Tools-With-Vibecoding/releases">
+    <img src="https://img.shields.io/badge/Install_for_Windows_10-.exe_(One--Click)-005A9E?style=for-the-badge&logo=windows&logoColor=white" alt="Install for Windows 10 (.exe)" />
+  </a>
+</p>
+
+<!-- Once release assets are uploaded, replace the links above with direct download URLs:
+  Windows 11: https://github.com/CetinSenkul/Mini-Life-Tools-With-Vibecoding/releases/download/time-planner-desktop%2Fv1.0.0/TimePlannerDesktop-win11-x64.exe
+  Windows 10: https://github.com/CetinSenkul/Mini-Life-Tools-With-Vibecoding/releases/download/time-planner-desktop%2Fv1.0.0/TimePlannerDesktop-win10-x64.exe
+-->
+
+**3-Step Setup (Zero Friction):**
+1. Click **Install for Windows 11** or **Install for Windows 10** above and pick the latest `.exe` file from [**GitHub Releases**](https://github.com/CetinSenkul/Mini-Life-Tools-With-Vibecoding/releases).
+2. Double-click the downloaded `.exe` — it runs immediately without extra runtimes or admin privileges.
+3. *(First launch only)* If Windows SmartScreen warns about an unsigned open-source app, click **More info → Run anyway**.
+
+> **Release Tag Format:** Because multiple tools share one monorepo, releases use `<tool-slug>/v<semver>` (for example, `time-planner-desktop/v1.0.0`).
 
 ### Run from Source
 1. Clone the repository:

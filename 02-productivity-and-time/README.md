@@ -8,4 +8,4 @@ Focused time-blocking, scheduling, and personal task management utilities that k
 
 | Tool | Description | Tech Stack | Status |
 | :--- | :--- | :--- | :---: |
-| [Time Planner Desktop](./time-planner-desktop/) | Offline daily time-blocking and task planner with local SQLite persistence. | C# / WPF | 📝 Planned |
+| [Time Planner Desktop](./time-planner-desktop/) | Offline daily time-blocking and task planner with local SQLite persistence and EN/TR language switch. | C# / WPF | 📝 Planned |

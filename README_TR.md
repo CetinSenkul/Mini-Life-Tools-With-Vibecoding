@@ -17,7 +17,7 @@
 | Kategori | Araç | Açıklama | Teknoloji | Durum |
 | :--- | :--- | :--- | :--- | :---: |
 | [Ders & Öğrenme](./01-study-and-learning/) | [PDF Study Reader](./01-study-and-learning/pdf-study-reader/) | Vurgulama, ders notu ve Markdown dışa aktarma özellikli yerel masaüstü PDF okuyucu. | C# / WPF | 📝 Planned |
-| [Üretkenlik & Zaman](./02-productivity-and-time/) | [Time Planner Desktop](./02-productivity-and-time/time-planner-desktop/) | Yerel SQLite destekli çevrimdışı günlük zaman bloklama ve görev planlayıcı. | C# / WPF | 📝 Planned |
+| [Üretkenlik & Zaman](./02-productivity-and-time/) | [Time Planner Desktop](./02-productivity-and-time/time-planner-desktop/) | Yerel SQLite destekli, EN/TR dil seçenekli çevrimdışı günlük zaman bloklama ve görev planlayıcı. | C# / WPF | 📝 Planned |
 | [Sağlık & Fitness](./03-health-and-fitness/) | [Workout Log Tracker](./03-health-and-fitness/workout-log-tracker/) | Minimal, yerel öncelikli antrenman günlüğü ve gelişim takip aracı. | Python / CLI | 📝 Planned |
 | [Günlük Araçlar](./04-daily-utilities/) | [Bulk File Renamer](./04-daily-utilities/bulk-file-renamer/) | Regex, numaralandırma ve güvenli önizleme (`--dry-run`) destekli toplu dosya yeniden adlandırıcı. | Python / CLI | 📝 Planned |
 | [Geliştirici & Sistem](./05-dev-and-system-helpers/) | [Local Backup Sync](./05-dev-and-system-helpers/local-backup-sync/) | Doğrulama toplamı (checksum) kontrollü artımlı yerel klasör yedekleme ve eşitleme aracı. | Python / CLI | 📝 Planned |
@@ -38,12 +38,31 @@ Her araç kendi izole klasöründe (`README.md`, `SPEC.md`, `src/`, `assets/`) y
 
 ---
 
-## 🚀 Hızlı Başlangıç ve Sürümler (Releases)
+## 🚀 Hızlı Başlangıç ve Tek Tıkla Kurulum (`.exe`)
 
-### Derlemeden Hazır İndir
-Bir araç `✅ Ready` durumuna ulaştığında, doğrudan çalıştırılabilir `.exe` / `.zip` paketleri [**GitHub Releases**](https://github.com/CetinSenkul/Mini-Life-Tools-With-Vibecoding/releases) sayfasında yayınlanır.
+Ekstra `.NET` veya Python kurmadan doğrudan çalıştırılabilen **tek dosya `.exe`** sürümü için Windows sürümünü seç:
 
-Birden fazla araç aynı monorepo içinde yer aldığı için sürüm etiketleri `<arac-klasoru>/v<surum>` formatını kullanır (ör. `pdf-study-reader/v0.1.0`).
+<p align="left">
+  <a href="https://github.com/CetinSenkul/Mini-Life-Tools-With-Vibecoding/releases">
+    <img src="https://img.shields.io/badge/Windows_11_i%C3%A7in_Kur-.exe_(Tek_T%C4%B1k)-0078D6?style=for-the-badge&logo=windows11&logoColor=white" alt="Windows 11 için Kur (.exe)" />
+  </a>
+  &nbsp;
+  <a href="https://github.com/CetinSenkul/Mini-Life-Tools-With-Vibecoding/releases">
+    <img src="https://img.shields.io/badge/Windows_10_i%C3%A7in_Kur-.exe_(Tek_T%C4%B1k)-005A9E?style=for-the-badge&logo=windows&logoColor=white" alt="Windows 10 için Kur (.exe)" />
+  </a>
+</p>
+
+<!-- Release dosyaları yüklendiğinde yukarıdaki bağlantılar doğrudan .exe indirme linkleriyle güncellenebilir:
+  Windows 11: https://github.com/CetinSenkul/Mini-Life-Tools-With-Vibecoding/releases/download/time-planner-desktop%2Fv1.0.0/TimePlannerDesktop-win11-x64.exe
+  Windows 10: https://github.com/CetinSenkul/Mini-Life-Tools-With-Vibecoding/releases/download/time-planner-desktop%2Fv1.0.0/TimePlannerDesktop-win10-x64.exe
+-->
+
+**3 Adımda Zahmetsiz Kullanım:**
+1. Yukarıdaki **Windows 11 için Kur** veya **Windows 10 için Kur** butonuna tıkla ve [**GitHub Releases**](https://github.com/CetinSenkul/Mini-Life-Tools-With-Vibecoding/releases) sayfasından güncel `.exe` dosyasını indir.
+2. İndirdiğin `.exe` dosyasına çift tıkla — ekstra kurulum veya yönetici izni gerekmeden hemen açılır.
+3. *(Sadece ilk açılışta)* Açık kaynak imzasız `.exe` için Windows SmartScreen uyarısı çıkarsa **Ek bilgi → Yine de çalıştır** seçeneğine tıkla.
+
+> **Sürüm Etiket Formatı:** Birden fazla araç aynı monorepo içinde yer aldığı için sürüm etiketleri `<arac-klasoru>/v<surum>` formatını kullanır (ör. `time-planner-desktop/v1.0.0`).
 
 ### Kaynak Koddan Çalıştırma
 1. Repoyu klonlayın:
