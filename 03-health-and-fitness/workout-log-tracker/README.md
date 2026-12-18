@@ -1,0 +1,32 @@
+# Workout Log Tracker
+
+> Minimal local-first exercise log, progressive overload tracker, and workout history viewer.
+
+<!-- Uncomment once a demo GIF or screenshot is added to ./assets/ -->
+<!-- ![Demo / Screenshot](./assets/demo.gif) -->
+
+## ✨ Features
+- Quick logging of exercises, sets, reps, and weights
+- Personal record (PR) detection and progress history
+- 100% Local-first data storage
+
+## 🛠️ Tech Stack
+- **Language / Framework:** Python / CLI
+- **Prerequisites:** Python 3.11+
+- **Storage:** Local SQLite / JSON
+
+## 🚀 Installation & Usage
+### Option 1: Download Ready-to-Use Release
+Download the latest build from the [Releases](https://github.com/CetinSenkul/Mini-Life-Tools-With-Vibecoding/releases) page (filter by tag prefix `workout-log-tracker/v*`).
+
+### Option 2: Run from Source
+```bash
+cd src
+# Add build/run commands once implementation starts
+```
+
+## 📋 Specification
+See [SPEC.md](./SPEC.md) for architecture notes, scope, and roadmap.
+
+## 📸 Screenshots
+*(Add screenshots to `./assets/` and link them here)*
